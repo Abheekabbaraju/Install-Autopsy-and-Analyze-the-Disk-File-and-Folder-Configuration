@@ -1,6 +1,6 @@
 # Install Autopsy and Analyze the Disk File and Folder Configuration
-### NAME - ABHEEK.A
-### REGNO - 212224100001
+# NAME: ABHEEK.A
+# REG NO: 212224100001
 ## AIM
 To install **Autopsy** and use it to analyze the disk’s file and folder configuration for forensic investigation.
 
@@ -53,13 +53,13 @@ Export or recover files if required for the investigation.
 
 ## OUTPUT:
 File and Folder Configuration Analysis Results
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/15349b76-3b54-49b8-ab4c-8ed98c00d9f0" />
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/4371b019-6af8-485a-bf48-e3b5623f80bb" />
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/bf84b3fa-a6fc-4063-a114-57ddd4b110f7" />
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/4160e907-cb00-4b9b-86c3-9ccfbdc40c3e" />
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/b8f4ff8b-4a59-4897-a78c-ad2083e1f661" />
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/9059f113-b563-40f2-808a-159285a337e5" />
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/6660c8bb-dccd-44b4-b86c-d4dd04f33d90" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c0b7f6ce-7ab1-4136-acda-4c5e87a9be5b" />
+
+<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/6ecc39fc-26bb-40e0-acd4-9ef64ecd66e1" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/533f8409-581d-4a1f-8a97-c6aeee28c817" />
+
+
 
 
 ## RESULT:
